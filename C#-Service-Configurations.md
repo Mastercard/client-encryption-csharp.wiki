@@ -104,7 +104,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithOaepPaddingDigestAlgorithmFieldName("oaepHashingAlgorithm")
         .WithEncryptionCertificateFingerprintFieldName("publicKeyFingerprint")
         .WithEncryptionCertificateFingerprint(encryptionCertificateFingerprint)
-        .WithValueEncoding(FieldValueEncoding.HEX)
+        .WithValueEncoding(FieldValueEncoding.Hex)
         .Build();
 ```
 
@@ -119,7 +119,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithEncryptedKeyFieldName("encryptedKey")
         .WithIvFieldName("iv")
         .WithOaepPaddingDigestAlgorithmFieldName("oaepHashingAlgorithm")
-        .WithValueEncoding(FieldValueEncoding.BASE64)
+        .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
 ```
 
@@ -134,7 +134,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithEncryptedKeyFieldName("encryptedKey")
         .WithIvFieldName("iv")
         .WithOaepPaddingDigestAlgorithmFieldName("oaepHashingAlgorithm")
-        .WithValueEncoding(FieldValueEncoding.BASE64)
+        .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
 ```
 
@@ -152,6 +152,6 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithIvHeaderName("x-iv")
         .WithOaepPaddingDigestAlgorithmHeaderName("x-oaep-hashing-algorithm")
         .WithEncryptionKeyFingerprintHeaderName("x-public-key-fingerprint")
-        .WithValueEncoding(FieldValueEncoding.BASE64)
+        .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
 ```
