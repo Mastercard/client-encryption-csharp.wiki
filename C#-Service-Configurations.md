@@ -152,6 +152,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithIvHeaderName("x-iv")
         .WithOaepPaddingDigestAlgorithmHeaderName("x-oaep-hashing-algorithm")
         .WithEncryptionKeyFingerprintHeaderName("x-public-key-fingerprint")
+        .WithEncryptionKeyFingerprint(encryptionKeyFingerprint)
         .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
 ```
