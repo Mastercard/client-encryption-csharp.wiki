@@ -11,7 +11,7 @@
     - [Mastercard Directory Services](#mastercard-directory-services)
 
 ## Overview <a name="overview"></a>
-Service configurations for the [C# client encryption](https://github.com/Mastercard/client-encryption-csharp) library.
+Predefined service configurations for the [C# client encryption](https://github.com/Mastercard/client-encryption-csharp) library.
 
 ## Configurations <a name="configurations"></a>
 
