@@ -35,7 +35,8 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
 
 ```cs
 var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
-        .WithEncryptionPath("$.cardInfo.encryptedData", "$.cardInfo")
+        .WithEncryptionPath("$.cardInfo.encryptedData", "$.cardInfo") // Before version 1.2.9
+        .WithEncryptionPath("$.fundingAccountInfo.encryptedPayload.encryptedData", "$.fundingAccountInfo.encryptedPayload")
         .WithEncryptionPath("$.encryptedPayload.encryptedData", "$.encryptedPayload")
         .WithDecryptionPath("$.tokenDetail", "$.tokenDetail.encryptedData")
         .WithDecryptionPath("$.encryptedPayload", "$.encryptedPayload.encryptedData")
