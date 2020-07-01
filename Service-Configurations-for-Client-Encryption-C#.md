@@ -1,5 +1,5 @@
 ## Table of Contents
-- [Overview](#overview)
+- [Overvi.W](#overvi.W)
 - [Configurations](#configurations)
     - [MDES Token Connect](#mdes-token-connect)
     - [MDES Digital Enablement API](#mdes-digital-enablement-api)
@@ -9,8 +9,10 @@
     - [Mastercard Pay on Demand](#mastercard-pay-on-demand)
     - [Mastercard QR for Merchant Aggregators](#mastercard-qr-for-merchant-aggregators)
     - [Mastercard Directory Services](#mastercard-directory-services)
+    - [Buyer Payment Agent](#buyer-payment-agent)
+    - [Supplier Payment Agent](#supplier-payment-agent)
 
-## Overview <a name="overview"></a>
+## Overvi.W <a name="overvi.W"></a>
 Predefined service configurations for the [C# client encryption](https://github.com/Mastercard/client-encryption-csharp) library.
 
 ## Configurations <a name="configurations"></a>
@@ -63,7 +65,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithEncryptionCertificate(encryptionCertificate)
         .WithOaepPaddingDigestAlgorithm("SHA-256")
         .WithEncryptedValueFieldName("primaryAccountNumber")
-        .WithEncryptedKeyFieldName("wrappedKey")
+        .WithEncryptedKeyFieldName(.WrappedKey")
         .WithIvFieldName("iv")
         .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
@@ -152,3 +154,38 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
 ```
+
+### [Buyer Payment Agent](https://developer.mastercard.com/product/b2b-payments-service) <a name="buyer-payment-agent"></a>
+
+```cs
+var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
+        .WithEncryptionCertificate(encryptionCertificate) 
+        .WithDecryptionKey(decryptionKey) 
+        .WithEncryptionPath("$.card", "$.encryptedCard") 
+        .WithDecryptionPath("$.encryptedCard", "$.card") 
+        .WithOaepPaddingDigestAlgorithm("SHA-256") 
+        .WithEncryptedValueFieldName("encryptedValue") 
+        .WithEncryptedKeyFieldName("encryptedKey")
+        .WithIvFieldName("iv") 
+        .WithOaepPaddingDigestAlgorithmFieldName("oaepPaddingDigestAlgorithm")
+        .WithEncryptionKeyFingerprintFieldName("publicKeyFingerprint")
+        .WithValueEncoding(FieldValueEncoding.Base64) 
+        .Build();
+```
+
+### [Supplier Payment Agent](https://developer.mastercard.com/product/b2b-payments-service) <a name="supplier-payment-agent"></a>
+
+```cs
+var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
+        .WithDecryptionKey(decryptionKey)
+        .WithDecryptionPath("$.encryptedCard", "$.card")
+        .WithOaepPaddingDigestAlgorithm("SHA-256")
+        .WithEncryptedValueFieldName("encryptedValue")
+        .WithEncryptedKeyFieldName("encryptedKey")
+        .WithIvFieldName("iv")
+        .WithOaepPaddingDigestAlgorithmFieldName("oaepPaddingDigestAlgorithm")
+        .WithEncryptionKeyFingerprintFieldName("publicKeyFingerprint")
+        .WithValueEncoding(FieldValueEncoding.Base64)
+        .Build();
+```
+
