@@ -65,7 +65,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .WithEncryptionCertificate(encryptionCertificate)
         .WithOaepPaddingDigestAlgorithm("SHA-256")
         .WithEncryptedValueFieldName("primaryAccountNumber")
-        .WithEncryptedKeyFieldName(.WrappedKey")
+        .WithEncryptedKeyFieldName("wrappedKey")
         .WithIvFieldName("iv")
         .WithValueEncoding(FieldValueEncoding.Base64)
         .Build();
