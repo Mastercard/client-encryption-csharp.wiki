@@ -1,5 +1,5 @@
 ## Table of Contents
-- [Overvi.W](#overvi.W)
+- [Overview](#overview)
 - [Configurations](#configurations)
     - [MDES Token Connect](#mdes-token-connect)
     - [MDES Digital Enablement API](#mdes-digital-enablement-api)
@@ -12,7 +12,7 @@
     - [Buyer Payment Agent](#buyer-payment-agent)
     - [Supplier Payment Agent](#supplier-payment-agent)
 
-## Overvi.W <a name="overvi.W"></a>
+## OvervieW <a name="overview"></a>
 Predefined service configurations for the [C# client encryption](https://github.com/Mastercard/client-encryption-csharp) library.
 
 ## Configurations <a name="configurations"></a>
