@@ -12,7 +12,7 @@
     - [Buyer Payment Agent](#buyer-payment-agent)
     - [Supplier Payment Agent](#supplier-payment-agent)
 
-## OvervieW <a name="overview"></a>
+## Overview <a name="overview"></a>
 Predefined service configurations for the [C# client encryption](https://github.com/Mastercard/client-encryption-csharp) library.
 
 ## Configurations <a name="configurations"></a>
