@@ -53,7 +53,7 @@ var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
         .Build();
 ```
 
-### Installment APIs <a name="installment-apis-for-financial-and-non-financial-institutions"></a>
+### Installment APIs <a name="installment-apis"></a>
 
 ```cs
 var config = FieldLevelEncryptionConfigBuilder.AFieldLevelEncryptionConfig()
